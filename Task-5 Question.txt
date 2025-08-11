@@ -1,0 +1,60 @@
+
+Task 5: Exploratory Data Analysis (EDA):--
+
+1. What is EDA and why is it important?
+EDA (Exploratory Data Analysis) is the process of exploring datasets to summarize their main characteristics using visualizations and statistics.
+It’s important because it:
+
+Helps understand data patterns, relationships, and anomalies
+
+Guides feature selection and model building
+
+Detects missing or inconsistent data early
+
+2. Which plots do you use to check correlation?
+Ans::
+. Heatmap (shows correlation matrix visually)
+
+. Pairplot (scatter plots for variable pairs)
+
+. Scatterplot (for two variables)
+
+3. How do you handle skewed data?
+Ans::
+Apply transformations (log, square root, Box-Cox)
+
+Use non-parametric methods
+
+Remove extreme outliers if justified
+
+Normalize or standardize values
+
+4. How to detect multicollinearity?
+Ans::
+. Check correlation matrix (high correlation > 0.8 between features)
+
+. Calculate Variance Inflation Factor (VIF) (>10 indicates strong multicollinearity)
+
+5. What are univariate, bivariate, and multivariate analyses?
+Ans::
+. Univariate: Analyzing one variable (e.g., histogram of age)
+
+. Bivariate: Analyzing two variables (e.g., scatter plot of age vs fare)
+
+. Multivariate: Analyzing more than two variables (e.g., multiple regression   analysis)
+
+6. Difference between heatmap and pairplot?
+Ans::
+. Heatmap: Shows numeric correlations between variables in a matrix format
+
+. Pairplot: Shows scatterplots between variable pairs and histograms on the diagonal
+
+7. How do you summarize your insights?
+
+. Highlight key patterns and trends found
+
+. Mention relationships between variables
+
+. Point out outliers or anomalies
+
+. Provide actionable recommendations for decision-making
